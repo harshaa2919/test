@@ -1,0 +1,6 @@
+{
+  "name": "GenAI Foundations Prep",
+  "description": "Interactive bilingual (English & Marathi) MCQ practice, mock exam simulator, and syllabus bank for the Certiport Generative AI Foundations certification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
